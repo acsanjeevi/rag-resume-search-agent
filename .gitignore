@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Environment variables - NEVER commit real credentials
+.env
+.env.local
+.env.production
+
+# Build files
+client/build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+
+# Temp files
+temp-*.js
+server/temp-*.js
+
+# Uploaded files (may contain sensitive documents)
+uploads/
+
+# Large binary data files
+src/data/*.xlsx
+
+# Test coverage
+coverage/
+
+# Response cache
+response.json
